@@ -99,7 +99,7 @@ Targets to publish and compare by implementation:
 
 ## Roadmap / TODO
 
-- Add an opt-in lock-free MPMC queue only after a tested reclamation strategy exists
+- Add an opt-in lock-free MPMC queue once a tested reclamation strategy is in place
 - Add epoll/kqueue handle wrappers with `unique_handle`
 - Extend backoff strategies and tune per architecture
 - Add perf graphs to `docs/` (SPSC throughput, MPMC scalability curves)
